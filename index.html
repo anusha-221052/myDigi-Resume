@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Resume | Professionally Crafted</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="75">
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <i class="bi bi-person-circle me-2 text-primary"></i>Anusha
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="skillsDropdown" role="button" data-bs-toggle="dropdown">
+                            Expertise
+                        </a>
+                        <ul class="dropdown-menu border-0 shadow-sm animate-up">
+                            <li><a class="dropdown-item" href="#skills">Tech Skills</a></li>
+                            <li><a class="dropdown-item" href="#projects">Recent Projects</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section text-center">
+        <div class="container animate-up">
+            <div class="row align-items-center">
+                <div class="col-lg-8 mx-auto">
+                    <h1 class="display-3 fw-bold mb-4">ANUSHA</h1>
+                    <p class="lead mb-5 opacity-75">Full-Stack Developer Specializing in Modern Frameworks & Scalable Architectures.</p>
+                    <div class="d-flex justify-content-center gap-3">
+                        <button id="heroContactBtn" class="btn btn-primary btn-lg shadow">Hire Me</button>
+                        <a href="#projects" class="btn btn-outline-light btn-lg border-2">View Projects</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main>
+        <!-- About Section -->
+        <section id="about" class="py-5">
+            <div class="container">
+                <div class="row g-5 align-items-center">
+                    <div class="col-md-5">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1537511446984-935f663eb1f4?q=80&w=1000&auto=format&fit=crop" class="img-fluid rounded-4 shadow-lg animate-up" alt="Profile">
+                            <div class="position-absolute bottom-0 start-0 glass p-3 mb-4 ms-n4 d-none d-lg-block">
+                                <h5 class="mb-0 fw-bold">5+ Years</h5>
+                                <p class="small mb-0">Experience</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-7">
+                        <h2 class="fw-bold mb-3 section-title">About Me</h2>
+                        <p class="text-muted mb-4 lead">I am a creative developer based in San Francisco, focused on creating clean, efficient, and user-friendly digital solutions. I believe in the power of code to solve real-world problems.</p>
+                        <div class="row g-4 mb-4">
+                            <div class="col-sm-6">
+                                <div class="p-3 border rounded-3 h-100">
+                                    <h6 class="fw-bold"><i class="bi bi-code-square text-primary me-2"></i> Clean Code</h6>
+                                    <p class="small text-muted mb-0">Writing maintainable and testable code is my top priority.</p>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="p-3 border rounded-3 h-100">
+                                    <h6 class="fw-bold"><i class="bi bi-lightning-charge text-primary me-2"></i> Fast Performance</h6>
+                                    <p class="small text-muted mb-0">Optimizing for speed and efficiency in every project.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="btn btn-outline-primary" data-bs-toggle="popover" title="Contact Me" data-bs-content="Reach out via email at hello@example.com">Quick Info</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-5 bg-white">
+            <div class="container">
+                <h2 class="text-center fw-bold mb-5 section-title">Professional Skills</h2>
+                <div class="row g-5">
+                    <div class="col-lg-6">
+                        <h5 class="mb-4 fw-bold">Development Stack</h5>
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="fw-semibold">Frontend (React/Vue)</span>
+                                <span class="badge bg-primary rounded-pill">90%</span>
+                            </div>
+                            <div class="progress" style="height: 12px;">
+                                <div class="progress-bar progress-bar-striped progress-bar-animated bg-primary" role="progressbar" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="fw-semibold">Backend (Node/Python)</span>
+                                <span class="badge bg-secondary rounded-pill">85%</span>
+                            </div>
+                            <div class="progress" style="height: 12px;">
+                                <div class="progress-bar progress-bar-striped progress-bar-animated bg-secondary" role="progressbar" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <h5 class="mb-4 fw-bold">Frameworks & Tools</h5>
+                        <div class="d-flex flex-wrap gap-3">
+                            <span class="badge py-3 px-4 text-bg-light border shadow-sm rounded-3"><i class="bi bi-bootstrap text-primary me-2"></i>Bootstrap 5</span>
+                            <span class="badge py-3 px-4 text-bg-light border shadow-sm rounded-3"><i class="bi bi-git text-danger me-2"></i>Git Versioning</span>
+                            <span class="badge py-3 px-4 text-bg-light border shadow-sm rounded-3"><i class="bi bi-cloud text-info me-2"></i>AWS Cloud</span>
+                            <span class="badge py-3 px-4 text-bg-light border shadow-sm rounded-3"><i class="bi bi-database text-warning me-2"></i>MongoDB</span>
+                            <span class="badge py-3 px-4 text-bg-light border shadow-sm rounded-3">TypeScript</span>
+                            <span class="badge py-3 px-4 text-bg-light border shadow-sm rounded-3">Docker</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-5">
+            <div class="container">
+                <h2 class="text-center fw-bold mb-5 section-title">Featured Work</h2>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 shadow-sm border-0">
+                            <img src="images/dashboard.png" class="card-img-top rounded-top-4" alt="Data Analytics Dashboard">
+                            <div class="card-body p-4">
+                                <h5 class="card-title fw-bold">Data Analytics Dashboard</h5>
+                                <p class="card-text text-muted">A real-time data visualization platform for enterprise metrics.</p>
+                                <div class="d-flex justify-content-between align-items-center mt-4">
+                                    <button class="btn btn-link text-primary p-0 fw-bold" data-bs-toggle="modal" data-bs-target="#projectModal1">Learn More <i class="bi bi-arrow-right"></i></button>
+                                    <span class="badge text-bg-primary">2023</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 shadow-sm border-0">
+                            <img src="https://images.unsplash.com/photo-1555421689-491a97ff2040?q=80&w=1000&auto=format&fit=crop" class="card-img-top rounded-top-4" alt="SaaS">
+                            <div class="card-body p-4">
+                                <h5 class="card-title fw-bold">SaaS Marketing Tool</h5>
+                                <p class="card-text text-muted">A suite of tools for automating digital marketing campaigns.</p>
+                                <div class="d-flex justify-content-between align-items-center mt-4">
+                                    <button class="btn btn-link text-primary p-0 fw-bold">Demo <i class="bi bi-box-arrow-up-right"></i></button>
+                                    <span class="badge text-bg-success">Live</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 shadow-sm border-0">
+                            <img src="images/finance.png" class="card-img-top rounded-top-4" alt="Smart Finance Tracker">
+                            <div class="card-body p-4">
+                                <h5 class="card-title fw-bold">Smart Finance Tracker</h5>
+                                <p class="card-text text-muted">A modern budgeting app with AI-powered expense tracking and automated categorization.</p>
+                                <div class="d-flex justify-content-between align-items-center mt-4">
+                                    <button class="btn btn-link text-primary p-0 fw-bold" data-bs-toggle="modal" data-bs-target="#projectModal2">Explore App <i class="bi bi-arrow-right"></i></button>
+                                    <span class="badge text-bg-info">2024</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="py-5 bg-light">
+            <div class="container">
+                <h2 class="text-center fw-bold mb-5 section-title">Journey So Far</h2>
+                <div class="row">
+                    <div class="col-lg-10 mx-auto">
+                        <div class="table-responsive glass p-4 mb-5">
+                            <table class="table table-hover align-middle mb-0">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Period</th>
+                                        <th>Role</th>
+                                        <th>Organization</th>
+                                        <th class="text-end">Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="fw-semibold">2021 - Present</td>
+                                        <td>Senior Software Engineer</td>
+                                        <td>InnovateX Labs</td>
+                                        <td class="text-end"><span class="badge bg-primary">Full-time</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td class="fw-semibold">2019 - 2021</td>
+                                        <td>Full Stack Developer</td>
+                                        <td>WebFlow Agency</td>
+                                        <td class="text-end"><span class="badge bg-secondary">Contract</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        
+                        <div class="list-group list-group-flush glass shadow-sm overflow-hidden">
+                          <div class="list-group-item bg-transparent p-4">
+                            <div class="d-flex w-100 justify-content-between">
+                              <h5 class="mb-1 fw-bold">Master's in Computer Science</h5>
+                              <small>Ongoing</small>
+                            </div>
+                            <p class="mb-1 text-muted">Stanford University - Specialization in AI</p>
+                          </div>
+                          <div class="list-group-item bg-transparent p-4">
+                            <div class="d-flex w-100 justify-content-between">
+                              <h5 class="mb-1 fw-bold">Bachelor's in Software Engineering</h5>
+                              <small>2018</small>
+                            </div>
+                            <p class="mb-1 text-muted">UC Berkeley</p>
+                          </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section id="gallery" class="py-5">
+            <div class="container">
+                <h2 class="text-center fw-bold mb-5 section-title">Inspiration Gallery</h2>
+                <div id="galleryCarousel" class="carousel slide shadow-lg rounded-4 overflow-hidden" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="0" class="active"></button>
+                        <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="1"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop" class="d-block w-100" alt="Work">
+                            <div class="carousel-caption glass py-3">
+                                <h5 class="fw-bold">My Creative Hub</h5>
+                                <p class="small mb-0">Where ideas turn into reality.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=1200&auto=format&fit=crop" class="d-block w-100" alt="Code">
+                            <div class="carousel-caption glass py-3">
+                                <h5 class="fw-bold">Digital Focus</h5>
+                                <p class="small mb-0">Deep diving into complex architectures.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#galleryCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#galleryCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="py-5 bg-white">
+            <div class="container">
+                <h2 class="text-center fw-bold mb-5 section-title">Workflow & Methods</h2>
+                <div class="accordion accordion-flush" id="workflowAccordion">
+                    <div class="accordion-item glass border-0 shadow-sm mb-3 rounded-3 overflow-hidden">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold px-4 py-3" type="button" data-bs-toggle="collapse" data-bs-target="#wf1">
+                                Development Process
+                            </button>
+                        </h2>
+                        <div id="wf1" class="accordion-collapse collapse" data-bs-parent="#workflowAccordion">
+                            <div class="accordion-body text-muted px-4">
+                                I follow an agile methodology, prioritizing modularity, scalability, and performance testing throughout the lifecycle.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item glass border-0 shadow-sm mb-3 rounded-3 overflow-hidden">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-bold px-4 py-3" type="button" data-bs-toggle="collapse" data-bs-target="#wf2">
+                                Collaborative Tools
+                            </button>
+                        </h2>
+                        <div id="wf2" class="accordion-collapse collapse" data-bs-parent="#workflowAccordion">
+                            <div class="accordion-body text-muted px-4">
+                                Proficient in Git, Jira, Slack, and Figma for seamless team integration.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-5 bg-light">
+            <div class="container">
+                <div class="row g-5">
+                    <div class="col-lg-5">
+                        <h2 class="fw-bold mb-4">Start a Conversation</h2>
+                        <p class="text-muted mb-5">Fill out the form to get started, or reach out directly.</p>
+                        <div class="list-group list-group-flush mb-5">
+                            <div class="list-group-item bg-transparent border-0 d-flex align-items-center mb-3">
+                                <div class="icon-box bg-white shadow-sm p-3 rounded-3 me-3">
+                                    <i class="bi bi-geo-alt text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="small text-uppercase fw-bold text-muted mb-0">Location</p>
+                                    <p class="mb-0">San Francisco, CA</p>
+                                </div>
+                            </div>
+                            <div class="list-group-item bg-transparent border-0 d-flex align-items-center mb-3">
+                                <div class="icon-box bg-white shadow-sm p-3 rounded-3 me-3">
+                                    <i class="bi bi-envelope text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="small text-uppercase fw-bold text-muted mb-0">Email</p>
+                                    <p class="mb-0">hello@yourdomain.com</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="alert alert-warning border-0 shadow-sm rounded-4 animate-up" role="alert">
+                            <h6 class="alert-heading fw-bold"><i class="bi bi-exclamation-triangle-fill me-2"></i>Note on Privacy</h6>
+                            <p class="small mb-0">Your data is never shared. I use it only to reply to your inquiry.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-7">
+                        <form id="mainContactForm" class="p-5 glass shadow-lg needs-validation" novalidate>
+                            <div class="row g-4">
+                                <div class="col-md-6 text-start">
+                                    <label class="form-label fw-semibold">Your Name</label>
+                                    <input type="text" class="form-control py-2 shadow-none" placeholder="First Last" required>
+                                    <div class="invalid-feedback">A name is required.</div>
+                                </div>
+                                <div class="col-md-6 text-start">
+                                    <label class="form-label fw-semibold">Email</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text bg-white"><i class="bi bi-envelope"></i></span>
+                                        <input type="email" class="form-control py-2 shadow-none" placeholder="email@example.com" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 text-start">
+                                    <label class="form-label fw-semibold">Service Needed</label>
+                                    <select class="form-select py-2 shadow-none">
+                                        <option selected>Web Development</option>
+                                        <option>App Design</option>
+                                        <option>Consultation</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6 text-start">
+                                    <label class="form-label fw-semibold">Project Urgency</label>
+                                    <div class="d-flex gap-4 pt-1">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="urgency" id="u1" checked>
+                                            <label class="form-check-label small" for="u1">Low</label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="urgency" id="u2">
+                                            <label class="form-check-label small" for="u2">High</label>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-12 text-start">
+                                    <label class="form-label fw-semibold">Message</label>
+                                    <textarea class="form-control py-2 shadow-none" rows="4" placeholder="Tell me about your project..." required></textarea>
+                                </div>
+                                <div class="col-12 text-start">
+                                    <div class="form-check mb-2">
+                                        <input class="form-check-input" type="checkbox" id="checkAgree" required>
+                                        <label class="form-check-label small" for="checkAgree">Agree to terms & conditions</label>
+                                    </div>
+                                </div>
+                                <div class="col-12 mt-4 text-center">
+                                    <button type="submit" class="btn btn-primary w-100 py-3 shadow transition-up">Send Message</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-5 text-white">
+        <div class="container text-center">
+            <h4 class="fw-bold mb-4">Let's Connect</h4>
+            <div class="d-flex justify-content-center gap-4 mb-5">
+                <a href="#" class="btn btn-outline-light rounded-circle shadow-sm p-3" data-bs-toggle="tooltip" title="Github"><i class="bi bi-github fs-5"></i></a>
+                <a href="#" class="btn btn-outline-light rounded-circle shadow-sm p-3" data-bs-toggle="tooltip" title="LinkedIn"><i class="bi bi-linkedin fs-5"></i></a>
+                <a href="#" class="btn btn-outline-light rounded-circle shadow-sm p-3" data-bs-toggle="tooltip" title="Twitter"><i class="bi bi-twitter-x fs-5"></i></a>
+            </div>
+            <hr class="opacity-10 mb-5">
+            <p class="small opacity-50 mb-0">© 2026 Developed with ❤️ by Antigravity AI.</p>
+        </div>
+    </footer>
+
+    <!-- Details Modal -->
+    <div class="modal fade" id="projectModal1" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content glass border-0 shadow-lg">
+                <div class="modal-header border-0 pb-0">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-4 p-md-5">
+                    <h3 class="fw-bold mb-4">Data Analytics Platform</h3>
+                    <img src="images/dashboard.png" class="img-fluid rounded-4 mb-4" alt="Data Analytics Dashboard">
+                    <p class="text-muted">A comprehensive data analytics suite built for modern enterprises. It provides real-time insights into user behavior and business performance.</p>
+                    <div class="row g-4 mt-2">
+                        <div class="col-md-6">
+                            <h6 class="fw-bold"><i class="bi bi-check-circle-fill text-primary me-2"></i>Key Feature</h6>
+                            <p class="small">Real-time stream processing using Apache Kafka.</p>
+                        </div>
+                        <div class="col-md-6">
+                            <h6 class="fw-bold"><i class="bi bi-check-circle-fill text-primary me-2"></i>Tech Used</h6>
+                            <p class="small">React, D3.js, Python, PostgreSQL.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer border-0 pt-0 pb-5 px-5">
+                    <button type="button" class="btn btn-secondary px-4 py-2" data-bs-dismiss="modal">Close</button>
+                    <a href="#" class="btn btn-primary px-4 py-2 shadow">Case Study</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Details Modal 2 -->
+    <div class="modal fade" id="projectModal2" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content glass border-0 shadow-lg">
+                <div class="modal-header border-0 pb-0">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-4 p-md-5">
+                    <h3 class="fw-bold mb-4">Smart Finance Tracker</h3>
+                    <img src="images/finance.png" class="img-fluid rounded-4 mb-4" alt="Personal Finance Tracker">
+                    <p class="text-muted">An innovative solution for personal budgeting. This app leverages AI models to automatically categorize transactions and provide predictive spend analysis.</p>
+                    <div class="row g-4 mt-2">
+                        <div class="col-md-6">
+                            <h6 class="fw-bold"><i class="bi bi-check-circle-fill text-primary me-2"></i>Key Feature</h6>
+                            <p class="small">AI-driven automated expense categorization.</p>
+                        </div>
+                        <div class="col-md-6">
+                            <h6 class="fw-bold"><i class="bi bi-check-circle-fill text-primary me-2"></i>Tech Used</h6>
+                            <p class="small">React Native, Python, TensorFlow, Azure.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer border-0 pt-0 pb-5 px-5">
+                    <button type="button" class="btn btn-secondary px-4 py-2" data-bs-dismiss="modal">Close</button>
+                    <a href="#" class="btn btn-primary px-4 py-2 shadow">View on Github</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
